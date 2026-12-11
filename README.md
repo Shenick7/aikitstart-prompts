@@ -9,6 +9,35 @@ The prompt collection is by **Shenick Jain** and is released under [Creative Com
 - [aikitstart.com](https://aikitstart.com)
 - [Browse prompts](https://aikitstart.com/prompts)
 - [Open-source feeds and MCP](https://aikitstart.com/open-source)
+- [Hugging Face starter dataset](https://huggingface.co/datasets/Shenick7/aikitstart-prompts-starter)
+- [Kaggle starter dataset](https://www.kaggle.com/datasets/shenickjain/aikitstart-prompts-starter)
+
+## Starter Datasets (51,250 Prompts, CC BY 4.0)
+
+The same starter sample is published in two places. Each dataset contains **51,250 unique prompts** across **50 categories** (1,025 prompts each, covering all 14 groups), in JSONL and CSV, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- **Hugging Face:** [Shenick7/aikitstart-prompts-starter](https://huggingface.co/datasets/Shenick7/aikitstart-prompts-starter)
+- **Kaggle:** [shenickjain/aikitstart-prompts-starter](https://www.kaggle.com/datasets/shenickjain/aikitstart-prompts-starter)
+
+| File | What it holds |
+| --- | --- |
+| `aikitstart-prompts-starter.jsonl` | One JSON object per line (51,250 rows) |
+| `aikitstart-prompts-starter.csv` | The same rows as CSV, with a header (51,250 rows) |
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Stable prompt id, unique in the file |
+| `category_slug` | Category slug on aikitstart.com |
+| `category_name` | Human-readable category name |
+| `category_group` | One of the 14 groups |
+| `title` | Prompt title |
+| `prompt` | Prompt text, ready to paste into an AI tool |
+| `source_url` | Category page on aikitstart.com |
+| `license` | Always `CC-BY-4.0` |
+
+Every `id` and every prompt text is unique. The 50 categories were drawn from the full catalog so that all 14 groups are represented, and each chosen category is included in full (1,025 prompts, with no filtering or rewriting).
+
+The full **10.5M+** library across **10,201 categories** is available live on [aikitstart.com](https://aikitstart.com), via the [JSON feeds](#public-json-api), and via [`/api/mcp`](https://aikitstart.com/api/mcp). The counts in [Live library](#live-library) are the 11 December 2026 reading (10,509,070 prompts in 10,201 categories). Use `get_library_stats` when you need the current total.
 
 ## Live library
 
